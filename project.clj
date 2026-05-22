@@ -1,4 +1,4 @@
-(defproject seesaw "1.5.1-SNAPSHOT"
+(defproject org.clojars.cmiles74/seesaw "1.5.1-SNAPSHOT"
   :description "A Swing wrapper/DSL for Clojure. You want seesaw.core, FYI. See http://seesaw-clj.org for more info."
 
   :url "http://seesaw-clj.org"
@@ -18,7 +18,7 @@
   ;
   ;   $ lein examples
   ;
-  :aliases { "examples" ["run" "-m" "seesaw.test.examples.launcher"] }
+  :aliases {"examples" ["run" "-m" "seesaw.test.examples.launcher"]}
 
   :dependencies [[org.clojure/clojure "1.12.5"]
                  [com.miglayout/miglayout "3.7.4"]
@@ -26,12 +26,12 @@
                  [org.swinglabs.swingx/swingx-core "1.6.3"]
                  [j18n "1.0.2"]
                  [com.fifesoft/rsyntaxtextarea "3.6.2"]]
-  :profiles { :dev {:dependencies [[com.stuartsierra/lazytest "1.1.2"]
+  :profiles {:dev {:dependencies [[com.stuartsierra/lazytest "1.1.2"]
                                   [lein-autodoc "0.9.0"]]}}
-  :repositories [["stuartsierra-releases" "https://stuartsierra.com/maven2"]]
-  :autodoc {
-    :name "Seesaw",
-    :page-title "Seesaw API Documentation"
-    :copyright "Copyright 2012, Dave Ray" }
+  :repositories [["stuartsierra-releases" "https://stuartsierra.com/maven2"]
+                 ["clojars" {:url "https://repo.clojars.org" :cred :gpg}]]
+  :autodoc {:name "Seesaw",
+            :page-title "Seesaw API Documentation"
+            :copyright "Copyright 2012, Dave Ray"}
   :java-source-paths ["jvm"])
 
